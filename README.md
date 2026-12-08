@@ -1,2 +1,0 @@
-# For-Auraa
-itulah pokoknya
